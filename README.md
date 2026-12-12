@@ -4,7 +4,7 @@
 
 **Full-stack web developer from Bangladesh 🇧🇩**
 
-I build real-time apps, privacy-first tools and products with full Bangla support.
+I build real-time apps, privacy-first tools and products for schools and everyday users.
 I like shipping things people can actually use: every project below has a live demo.
 
 [![Email](https://img.shields.io/badge/Email-mdnajiurrahmanrana%40gmail.com-0E8F5B?style=flat&logo=gmail&logoColor=white)](mailto:mdnajiurrahmanrana@gmail.com)
@@ -17,7 +17,7 @@ I like shipping things people can actually use: every project below has a live d
 ## 🚀 Featured projects
 
 ### 📝 [Examly](https://github.com/Najiur11/examly) · [Live demo](https://examly-sigma.vercel.app)
-An open-source online exam platform for schools, colleges and coaching centres. Teachers build question papers (including Bangla creative questions), students take timed exams that are graded automatically, and results come with question analysis. Works in five languages, including right-to-left Arabic.
+An open-source online exam platform for schools, colleges and coaching centres. Teachers build question papers, students take timed exams that are graded automatically, and results come with question analysis. Works in five languages, including right-to-left Arabic.
 
 `Next.js` `React` `TypeScript` `Supabase` `PostgreSQL (Row Level Security)` `Tailwind CSS` `AI`
 
@@ -27,7 +27,7 @@ A full-stack real-time messenger: private and group chats, audio/video calls, fi
 `Node.js` `Express` `Socket.IO` `PostgreSQL` `WebRTC` `PWA` `GitHub Actions`
 
 ### 📄 [KagojNest](https://github.com/Najiur11/kagojnest) · [Live demo](https://najiur11.github.io/kagojnest/)
-22 free PDF and image tools that run entirely in the browser, so files are never uploaded. Merge, split, compress, sign, redact, OCR in English and Bangla, a CV maker and an optional AI assistant. Works offline and can be installed as an app.
+22 free PDF and image tools that run entirely in the browser, so files are never uploaded. Merge, split, compress, sign, redact, OCR, a CV maker and an optional AI assistant. Works offline and can be installed as an app.
 
 `JavaScript` `PDF.js` `pdf-lib` `Tesseract.js` `Service Worker` `PWA`
 
@@ -73,7 +73,7 @@ A full-stack real-time messenger: private and group chats, audio/video calls, fi
 ## 🌱 What I care about
 
 - **Privacy and security**: two-step verification, rate limiting, row-level security, and tools that keep files on the user's device.
-- **Bangla on the web**: OCR, fonts and layouts that handle Bangla text properly.
+- **Clean, accessible UI**: light and dark modes, mobile-first layouts and multi-language support.
 - **Finished products**: tests, CI, documentation and a live demo for every project.
 
 ## 📫 Get in touch
