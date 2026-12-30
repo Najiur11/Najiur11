@@ -2,7 +2,7 @@
 
 # Hi, I'm Najiur 👋
 
-**Full-stack web developer from Bangladesh 🇧🇩**
+**Creative Developer & 3D Designer**
 
 I build real-time apps, privacy-first tools and products for schools and everyday users.
 I like shipping things people can actually use: every project below has a live demo.
